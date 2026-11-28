@@ -1,109 +1,82 @@
 ---
 name: artisticanything
-description: Next-generation game art direction and visual engineering framework to elevate any 2D, 2.5D, or 3D game to top-tier modern aesthetic quality using physical simulation, cinematic lighting, coherent VFX grammar, multi-scale detail, and procedural shader craft. Use when the user asks for artisticanything, wants to upgrade game graphics from childish or generic programmer art to breathtaking realistic or high-craft stylized visuals, design large-scale environmental VFX (fluid simulation, destruction, shockwaves, lighting, volumetrics, interactive foliage, dioramas), establish cohesive art direction, silhouettes, colorimetry (ACES/AgX), tactile game feel, or eliminate visual clutter and mismatched effects across HTML5 Canvas, WebGL/WebGPU, or 3D engines (artisticanything, nang tam tham my game, lam dep moi thu, do hoa the he moi, hieu ung chan thuc quy mo lon, thiet ke tham my game dinh cao).
+description: Silicon-native next-generation game art direction and visual engineering framework that surpasses standard WebGPU and legacy shader pipelines when a GPU is available—and sustains cinema-grade ACES lighting, volumetric depth, and physical VFX even on pure CPU (no-GPU) hardware. Use when the user asks for artisticanything, wants ultra-fast ultra-artistic game graphics beyond WebGPU/traditional shaders, needs native CUDA PTX/Vulkan RT+Tensor Core rendering, WebGPU compute visibility buffers, bare-metal AVX2/WASM SIMD128 CPU cinema rendering, ReSTIR GI, Multigrid BFECC fluid simulation, Voronoi destruction, ACES/AgX colorimetry, or cohesive Master Visual Genome art direction (artisticanything, nang tam tham my game, lam dep moi thu, do hoa the he moi, vuot troi webgpu, sieu toc sieu art).
 ---
-# ArtisticAnything
+# ArtisticAnything (Silicon-Native & Beyond-Shader Edition)
 
 ## Summary
 
-Elevate any game from flat, childish, or fragmented programmer art into top-tier next-generation visual artistry. Great modern game aesthetics are not random particle spam or bright neon clutter: they are the disciplined fusion of physical light transport, real-time environmental simulation, unmistakable silhouette grammar, multi-scale surface detail, and cohesive diegetic UI. This skill enforces an art-directed, physics-grounded rendering pipeline that works seamlessly across zero-dependency HTML5 Canvas, WebGL2/WebGPU, and modern 3D engines while eliminating visual conflicts, redundancy, and stylistic debt.
+Elevate any 2D, 2.5D, or 3D game into top-tier cinema-grade visual artistry at raw silicon speed. Combining disciplined next-gen art direction with bare-metal systems engineering (`SpeedUpAnything` DNA), this framework surpasses conventional WebGPU/WebGL and legacy multi-pass shader engines when hardware GPUs are present—while executing an ultra-fast SIMD fixed-point analytical renderer so even GPU-less (CPU-only) environments run rich ACES lighting, volumetric fog, normal-mapped micro-surfaces, and physical VFX at locked 60+ FPS.
 
 ## When to Use
 
-- The user wants to apply `artisticanything` or elevate a game's visual quality to modern AAA or prestige-indie aesthetic standards.
-- The user flags current visuals as childish, flat, noisy, cluttered, or suffering from mismatched effects that break gameplay clarity.
-- The user wants large-scale, intricate, physically reactive visuals: real-time fluid/smoke/fire advection, environmental fracture and destruction, volumetric lighting, interactive foliage, dynamic shadows, or tactile diorama/stylized rendering.
-- The user wants to design a unified art bible, lighting rig, colorimetry pipeline, procedural material system, custom vector/pixel iconography, or diegetic HUD for a new or existing game.
+- The user wants to apply `artisticanything` or push game graphics far beyond standard WebGPU, Three.js, or legacy multi-pass shader limits.
+- The user needs an adaptive rendering architecture that exploits raw native GPU primitives (CUDA PTX, Vulkan/DX12/Metal RT & Tensor Cores) when available, zero-overhead WebGPU compute pipelines in browsers, and bare-metal AVX2/WASM SIMD128 rendering when no GPU is available.
+- The user flags current visuals as childish, flat, noisy, cluttered, or bottlenecked by slow shaders, overdraw, or heavy post-processing passes.
+- The user wants real-time ReSTIR global illumination, Multigrid BFECC fluid smoke/fire/magic, Voronoi/SDF environmental destruction, interactive foliage, ACES/AgX colorimetry, or cohesive diegetic UI.
 
 ## Core Principles
 
-1. **Lighting and Value Hierarchy First**: Every scene must read clearly in pure grayscale before color is added. Enforce strict tonal separation across Background (low contrast, atmospheric fog), Midground/Arena (medium value, rich micro-texture), and Foreground/Actors (high silhouette contrast, focused specular/rim highlights).
-2. **Physical Grounding Over Floating Graphics**: Nothing floats in a void. Every entity must cast grounded contact shadows/ambient occlusion, receive bounce light from its environment, and leave physical aftermath (scorch marks, dust wakes, fluid turbulence, cracked terrain, bent grass).
-3. **Coherence Beats Clutter**: Every skill, particle, shader, and UI element must obey one unified physical grammar, palette temperature, and scale law. Delete conflicting or overlapping effects rather than stacking more glow on top of muddy visuals.
-4. **Multi-Scale Contrast (Macro Majesty + Micro Precision)**: Pair monumental architectural scale, sweeping atmospheric depth, and expansive environmental vistas with crisp sub-pixel/micro-surface detail, tactile weathering, and intentional negative space (areas of visual rest).
-5. **Mathematical Craft Over Bloated Assets**: Replace verbose, duplicated drawing loops and crude text/emoji placeholders with compact procedural shaders, signed distance fields (SDFs), parametric vector silhouettes, shared material/palette matrices, and GPU-driven simulation kernels.
+1. **Silicon-Native Cascade Over API Tax**: Never settle for lowest-common-denominator graphics APIs. Probe hardware at startup and cascade across **Tier 0 (Raw CUDA PTX / Vulkan RT & Tensor Cores) -> Tier 1 (WebGPU Compute Visibility Buffer & Subgroup Ops) -> Tier 2 (WebGL2 Single-Pass Uber-Buffer) -> Tier 3 (Bare-Metal AVX2 / WASM SIMD128 Q15 CPU Cinema Renderer)**.
+2. **Beyond-Shader Mathematical Rendering**: Eliminate G-buffer bandwidth bloat, polygon overdraw, and slow iterative shaders. Shade visible pixels exact-once via **64-bit Visibility Buffers**, hybridize **Analytic SDFs + 3D/2.5D Gaussian Splats**, compute indirect bounce via **ReSTIR Spatiotemporal Reservoirs**, solve fluids in **2 Multigrid V-Cycles**, and fuse all post-processing into **one register-resident pass**.
+3. **Lighting and Value Hierarchy First**: Every scene must read instantaneously in pure grayscale before color is added. Enforce strict luminance separation across Far Atmospheric Backdrop, Playable Arena, and High-Contrast Actor/Boss Silhouettes.
+4. **Physical Grounding Over Floating Graphics**: Nothing floats in a void. Every entity casts grounded Contact Ambient Occlusion, receives real-time indirect bounce light, and leaves persistent world aftermath (fluid wakes, scorch marks, cracked Voronoi terrain, shock-bent foliage).
+5. **Coherence Beats Clutter (Master Visual Genome)**: Centralize lighting angles, 60-30-10 tonal palettes, material curves, and skill VFX physics inside one compact unified parameter matrix (`VISUAL_GENOME`) so 100+ bosses and abilities never clash or create visual mud.
 
 ## Steps
 
-### Phase 1: Aesthetic Forensics and Visual Debt Audit
+### Phase 1: Aesthetic Forensics & Hardware Cascade Selection
 
-Before writing rendering code or adding effects, audit the scene and eliminate root aesthetic flaws:
+1. **Eliminate visual immaturity and structural debt**:
+   - Strip childish defaults: uncalibrated 100% neon primaries, raw linear gradients, floating unshadowed primitives, system emojis/text placeholders, and inconsistent texel densities (mixels).
+   - Remove redundant draw calls, conflicting blend modes, and multi-pass post-processing chains that burn VRAM bandwidth.
+2. **Lock the Target Aesthetic Pillar & Master Visual Genome**:
+   - Read `references/art-direction-and-coherence-spec.md` and select ONE dominant visual pillar (Atmospheric Realism / Dark-Epic, Painterly Stylized Film, Tactile Papercraft Diorama, High-Craft Neo-Vector Silhouette, or Dynamic-Lit HD-2D Pixel Craft).
+   - Encode the entire world's lighting rig, temperature split, roughness curve, and skill physics into one compact `VISUAL_GENOME` matrix.
+3. **Select the Optimal Silicon Execution Tier**:
+   - Read `references/silicon-native-rendering-and-beyond-shaders.md` and bind the pipeline to the strongest available hardware path (Native RT+Tensor Cores, WebGPU Compute-Raster, WebGL2 Uber-Texture, or AVX2/WASM SIMD128 Q15 CPU) within strict memory budgets.
 
-1. **Diagnose visual immaturity and debt**:
+### Phase 2: Beyond-Shader Lighting, Global Illumination & Colorimetry
 
-   - Identify childish defaults: uncalibrated 100% saturation primaries, raw linear gradients, floating circles/rectangles with no contact shadows, emoji/text placeholders, and uniform noise without scale hierarchy.
-   - Detect effect collisions and contradictions: skills whose glow blinds silhouettes, competing particle palettes, mismatched art resolutions (mixels), or independent draw routines that overwrite each other's blend modes.
+Read `references/visual-physics-and-shader-playbook.md` and `references/silicon-native-rendering-and-beyond-shaders.md` for exact algorithms:
 
-2. **Lock the Target Aesthetic Pillar**:
+1. **Exact-Once Visibility Shading & Analytic Micro-Surfaces**:
+   - Write a compact 64-bit Visibility ID (`PrimitiveID + Barycentrics`) or tile-binned SDF list, then evaluate PBR Schlick Fresnel, dual-scale procedural micro-normals, and subsurface scattering (SSS) once per pixel in registers.
+2. **Real-Time Multi-Bounce Indirect Light (ReSTIR / L2 Spherical Harmonics)**:
+   - On GPU tiers, run **ReSTIR Spatiotemporal Reservoir Resampling** (1-2 samples/pixel + temporal history + spatial neighbor reuse) so glowing skills, fire, and sky domes cast true colored bounce light onto armor, smoke, and terrain.
+   - On CPU/lightweight tiers, evaluate pre-convolved **9-coefficient L2 Spherical Harmonics** + analytic directional key/rim lights in Q15 fixed-point SIMD.
+3. **Single-Pass Register-Resident Fused Uber-Post**:
+   - Fuse Dual-Kawase Bloom reconstruction, jittered volumetric god-rays, screen-space shockwave refraction, **ACES Filmic / AgX** tone mapping, temporal subpixel accumulation (TAAU), and blue-noise micro-grain into **one single pass** with zero intermediate VRAM roundtrips.
 
-   - Read `references/art-direction-and-coherence-spec.md` and select one clear visual pillar (Photorealistic Dark-Fantasy/Sci-Fi, Painterly Stylized Film, Tactile Miniature/Papercraft Diorama, High-Craft Neo-Vector Silhouette, or Dynamic-Lit HD-2D Pixel Craft). Never mix incompatible pillars inside the same world.
-   - Define a compact **Master Visual Genome**: a single structured parameter/weight table encoding key-light angle, atmospheric scatter tint, 60-30-10 tonal palette (60% dominant moody/neutral base, 30% structural secondary, 10% high-energy emissive focal accent), material roughness curve, and camera projection rules.
+### Phase 3: Living World Physics & Coherent 4-Beat Skill VFX
 
-### Phase 2: Cinema Lighting, Colorimetry, and Depth Architecture
+1. **High-Speed Physical Simulation**:
+   - Drive smoke, fire, magic trails, and air wakes via **Multigrid V-Cycle Pressure Projection + BFECC Advection + Vorticity Confinement** (10x faster and sharper than legacy 40-step Jacobi shaders), shaded with density-gradient pseudo-normals so clouds have volumetric self-shadowing.
+   - Drive heavy impacts and environmental skills via **Voronoi/SDF fracture**, impulse debris physics, persistent scorch/fissure decal layers, and wind/shockwave-reactive layered foliage and Verlet cloth.
+2. **Enforce the 4-Beat Kinetic Feel & Silhouette Grammar**:
+   - Choreograph every action across **Anticipation** (inward energy gather + crisp ground telegraph), **Peak Impact** (30-70ms hitstop, contrast flash frame, shockwave refraction, directional damped-spring camera impulse), **Active Energy** (distinct geometric silhouette: crescent slash, crystalline shards, vorticity vortex, recursive lightning), and **Physical Aftermath** (curling backlit smoke, cooling embers, persistent craters).
 
-Read `references/visual-physics-and-shader-playbook.md` for concrete Canvas, WebGL2, and WebGPU shader equations and implementations.
+### Phase 4: High-Craft Diegetic UI & Deterministic Pipeline
 
-1. **Build a physically plausible light rig**:
-
-   - Establish a directional Key Light (warm or cold dominant source), Hemisphere Sky/Ground Fill (subtle opposing temperature), and Silhouette Rim Light to separate characters and bosses cleanly from complex backgrounds.
-   - Ground every actor and prop with soft directional shadows plus a tight dark Contact Ambient Occlusion anchor directly underneath.
-
-2. **Construct multi-layer atmospheric depth**:
-
-   - Separate the world into depth planes with exponential distance fog / Rayleigh-Mie aerial perspective so distant monoliths shift toward horizon sky luminance and lose high-frequency contrast.
-   - Add subtle parallax, volumetric god-ray shafts, drifting ambient motes, and directional depth-of-field cues to sell massive world scale.
-
-3. **Apply filmic tone mapping and disciplined post-processing**:
-
-   - Render high-energy lighting and emissives in linear HDR space (or clamped high-dynamic buffers) and compress to display sRGB using **ACES Filmic** or **AgX** tone mapping so bright impacts shift naturally toward warm incandescent white instead of clipping into harsh flat neon.
-   - Apply physically thresholded dual-Kawase bloom strictly to true energy peaks, paired with subtle edge vignette and kinetic-only chromatic aberration or heat-haze distortion.
-
-### Phase 3: Living World Physics and Coherent Skill VFX
-
-Transform static arenas and generic particles into tactile, reactive worlds:
-
-1. **Upgrade VFX from static sprites to physical simulations**:
-
-   - Drive magic, plasma, fire, mist, and impact wakes through lightweight **2D/3D Eulerian fluid advection with vorticity confinement** or curl-noise velocity fields so trails swirl, dissipate, and interact with movement organically.
-   - Drive heavy impacts and environmental skills through **real-time Voronoi/SDF fracture, shockwave displacement, persistent craters, flying debris, and shock-bent foliage/tall grass** so combat visibly transforms the battlefield.
-
-2. **Enforce the 4-Beat Kinetic Feel and Silhouette Grammar**:
-
-   - Choreograph every action and boss ability across four readable beats: **Anticipation** (telegraphed gather/silhouette shift + negative-space tension), **Impact** (micro hitstop 30-70ms, crisp flash frame, directional shockwave, damped spring camera impulse), **Follow-Through** (cloth/ribbon/fluid inertia), and **Aftermath** (lingering smoke, embers, scorch decals, settling dust).
-   - Give every skill a distinct geometric silhouette and physical behavior (e.g., razor-clean vector arcs, crystalline shards, dense fluid vortexes, tectonic fissures) so players identify abilities instantaneously without UI labels.
-
-3. **Synthesize rich micro-surfaces cleanly**:
-
-   - Inject procedural micro-normal grain, edge wear, metallic Fresnel reflections, subsurface scattering approximations, or crisp multi-layered origami/papercraft bevels directly in shaders or pre-baked offscreen material atlases.
-   - Keep visual math compact: store per-material and per-skill parameters inside unified data tables/matrices rather than copy-pasted imperative drawing code.
-
-### Phase 4: High-Craft Diegetic UI and Unified Visual Architecture
-
-1. **Eliminate visual friction in the HUD**:
-
-   - Replace raw text labels and system emojis with crisp procedural vector paths or custom pixel-rendered iconography that inherits the game's exact stroke weight, lighting, and palette.
-   - Anchor status feedback diegetically in the world whenever possible (charge auras, weapon glow, cracked armor, subtle ground telegraph rings).
-   - Maintain responsive elegance: preserve full structured controls on desktop viewports while collapsing controls on compact mobile screens into minimal, translucent, centered icons so the artwork owns the viewport.
-
-2. **Consolidate the rendering pipeline**:
-
-   - Execute rendering through one deterministic pass order: `Background/Sky -> Atmospheric Far Layer -> Terrain & Persistent Decals -> Ground Shadows/AO -> Interactive Foliage & Entities (Depth-Sorted) -> Physical Fluid/Destruction & Coherent VFX -> Volumetric Lighting & Tone-Mapped Post -> Crisp Diegetic HUD`.
-   - Ensure visual fidelity coexists with locked 60+ FPS performance via offscreen static layer caching, instanced GPU draws, half-res fluid/bloom buffers, and adaptive quality scaling.
+1. **Zero-Friction Diegetic HUD**:
+   - Replace emojis and generic text buttons with crisp procedural vector paths or pixel-crafted icons inheriting the `VISUAL_GENOME`.
+   - Anchor charge states, armor cracks, and danger telegraphs diegetically in the world. Preserve clean edge-aligned panels on desktop while collapsing controls into compact, translucent, centered minimal icons on mobile viewports.
+2. **Execute One Deterministic Zero-Stall Pipeline**:
+   - Run `Visibility/SDF Cull -> Lighting + ReSTIR/SH GI -> Multigrid Fluid & Voronoi Destruction -> Analytic Sky/Volumetric Aerial Perspective -> Single-Pass Fused ACES Uber-Post -> Crisp Vector HUD` at locked 60-240 FPS.
 
 ## Verification Criteria
 
-Confirm all five aesthetic gates before finishing any visual design or refactor:
+Confirm all five gates before concluding any visual architecture or implementation:
 
-1. **The Squint / Grayscale Test**: Desaturating the frame into grayscale still preserves instant readability of the player, enemies, hazards, and navigable terrain through luminance contrast alone.
-2. **The Freeze-Frame Silhouette Test**: Pausing at any random combat frame yields a strong, iconic, poster-worthy composition where silhouettes and skill trajectories read cleanly without visual mud.
-3. **Physical Grounding and World Reactivity**: Every entity sits firmly on its surface via contact shadows/AO, and player actions visibly disturb the environment (fluid wakes, debris, grass bend, scorch marks, lighting bounce).
-4. **Zero Aesthetic Debt**: Zero emoji/placeholder UI, zero mixels (inconsistent pixel density), zero blinding uncalibrated neon clipping, and zero conflicting or broken skill effects.
-5. **Coherent Palette and Sustained Smoothness**: At least 85% of the frame breathes in disciplined base/secondary tones so the 10% focal accents command attention, running smoothly at target frame rate with clean, compact, non-redundant code.
+1. **Silicon Efficiency & Frame Budget**: Zero redundant G-buffer/post-process passes; locked 60-240 FPS on GPU tiers and locked 60+ FPS on pure CPU SIMD fallback.
+2. **The Squint / Grayscale Test**: Desaturating the frame preserves instant readability of player, threats, hitboxes, and terrain through luminance hierarchy alone.
+3. **The Freeze-Frame Silhouette Test**: Pausing at any random combat frame yields a clean, poster-worthy composition with unmistakable silhouettes and zero neon mud.
+4. **Physical Grounding & World Reactivity**: Every entity sits firmly on Contact AO, receives environmental bounce light, and visibly transforms the arena (fluid wakes, fracture debris, bent grass, scorch decals).
+5. **Zero Aesthetic Debt**: Zero emojis/system-font placeholders, zero mixels, zero uncalibrated RGB clipping, and 30-40% calm negative space framing the focal action.
 
 ## Gotchas
 
-- **Glow and Bloom Inflation**: Cranking additive bloom on every particle turns combat into an unreadable white blob. Restrict bloom to pixels strictly above an energy threshold (`luminance > 1.0`) and reserve max emissive intensity for brief peak impact frames.
-- **Over-Detailing Everything (Zero Visual Rest)**: Packing high-frequency texture noise across the entire background destroys figure-ground separation and looks amateurish. Keep backgrounds broader, lower-contrast, and atmospherically softened so foreground micro-detail pops.
-- **Linear-Space Color Mud**: Blending lights or fog directly in gamma-encoded sRGB creates dark muddy fringes around bright colors. Convert inputs to linear space for lighting/blending and apply ACES/AgX tone mapping + sRGB encoding at the final output pass.
-- **Disjointed "Tech Demo" Effects**: Bolting a gorgeous fluid sim or fracture shader onto a game without matching its palette, lighting direction, and scale makes the effect look pasted on and breaks immersion. Bind every simulation buffer directly to the scene's Master Visual Genome.
-- **Uncalibrated Screen Shake and Hitstop**: Violent random camera shake or overly long freezes feel broken instead of weighty. Use directional damped-spring camera impulses aligned to the impact vector and keep hitstop crisp (2-4 frames for light strikes, 4-6 frames for heavy finishers).
+- **Multi-Pass Post-Processing Bandwidth Traps**: Chaining 6-8 separate fullscreen fragment passes (`BloomDown -> BloomUp -> GodRays -> Refraction -> ToneMap -> Grain`) kills mobile/iGPU and 4K framerates. Fuse reconstruction and grading into one register-resident shader pass.
+- **Jacobi Fluid Viscosity & Cost**: Running 40 Jacobi pressure iterations in a naive fragment shader is both slow and overly blurry. Use a 3-level Multigrid V-cycle (2 iterations per level) + BFECC advection for crisp, fast curls.
+- **Naive CPU Fallback Degradation**: Never drop shadows, bounce lighting, or ACES tone mapping when no GPU is present; execute tiled AVX2/WASM SIMD128 scanlines with L2 Spherical Harmonics and blue-noise dithering so CPU rendering retains cinema aesthetics.
+- **Glow & Bloom Inflation**: Restrict bloom strictly to linear HDR peaks (`luminance > 1.0`) and attenuate Tier-0/1 ambient particles automatically whenever a Tier-3 Ultimate fires.

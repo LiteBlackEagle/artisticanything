@@ -1,14 +1,13 @@
-# ArtisticAnything Examples & Master Visual Genome Templates
+# ArtisticAnything v2.0 Examples & Silicon-Native Templates
 
-Ready-to-use visual parameter genomes and prompt recipes for upgrading 2D, 2.5D, and 3D games.
+Ready-to-use `VISUAL_GENOME` matrices and architecture prompts for Native GPU, WebGPU, and pure-CPU SIMD builds.
 
-## 1. Master Visual Genome Template (Compact JS/JSON Matrix)
-
-Drop this compact parameter table into any HTML5 Canvas, WebGL2, or WebGPU project to drive lighting, materials, fluid simulation, and skill VFX from one conflict-free source of truth:
+## 1. Master Visual Genome Template (Compact JS/C/WGSL Matrix)
 
 ```javascript
 export const VISUAL_GENOME = {
   pillar: "ATMOSPHERIC_REALISM_DARK_EPIC",
+  siliconCascade: ["NATIVE_CUDA_VULKAN_RT", "WEBGPU_COMPUTE_VISBUF", "WEBGL2_UBER", "CPU_SIMD_Q15_SH"],
   lighting: {
     keyDir: [-0.55, -0.72, 0.42],
     keyColor: [1.0, 0.90, 0.74],
@@ -31,20 +30,13 @@ export const VISUAL_GENOME = {
 
 ## 2. Prompt Recipes
 
-### Upgrade an Existing Single-File HTML5 / WebGL Game
+### Build a Silicon-Native Renderer (Beyond WebGPU + Pure CPU Fallback)
 
 ```text
-Apply artisticanything:
-1. Audit visual debt and strip any uncalibrated neon clutter, emoji icons, or conflicting skill overlays.
-2. Lock an Atmospheric Realism Master Visual Genome with night-default split-temperature lighting and ACES Filmic tone mapping.
-3. Upgrade magic/fire/wind skills to Eulerian fluid advection with vorticity confinement and Voronoi ground fracture decals.
-4. Keep code compact via shared parameter matrices and preserve clean responsive desktop/mobile HUD controls.
-```
-
-### Build a Tactile 2.5D / HD-2D Diorama World
-
-```text
-Apply artisticanything using Pillar 3 (Tactile Miniature / Papercraft Diorama) or Pillar 5 (Dynamic-Lit HD-2D Pixel Craft):
-- Enforce texel-locked micro-surfaces with native-resolution normal-mapped key/rim lighting and contact AO shadows.
-- Add wind-driven and shockwave-reactive tall grass blades, drifting atmospheric motes, and volumetric light shafts.
+Apply artisticanything v2.0 with SpeedUpAnything bare-metal architecture:
+1. Implement the 4-Tier Silicon Cascade:
+   - Tier 0 (Native GPU): Raw CUDA PTX / Vulkan Mesh & Compute shaders with RT + Tensor Core denoising at 4K 120+ FPS.
+   - Tier 1 (Browser WebGPU): 64-bit Compute Visibility Buffer + GPU-driven indirect rendering + subgroup ops.
+   - Tier 3 (No-GPU / Pure CPU): 8x8 tile-binned AVX2 / WASM SIMD128 scanline + Analytic SDF renderer with Q15 L2 Spherical Harmonics GI and blue-noise dithering at 60+ FPS.
+2. Replace legacy multi-pass shaders with ReSTIR spatiotemporal GI, Multigrid BFECC fluid smoke/fire, Voronoi ground fracture, and a single-pass register-resident ACES Uber-Post.
 ```

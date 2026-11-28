@@ -16,7 +16,7 @@ Choose ONE dominant pillar per game and enforce its rules everywhere (world, act
 
 ## 2. The Master Visual Genome (Unified Parameter Architecture)
 
-Never scatter hardcoded hex colors, random particle sizes, or conflicting alpha rules across dozens of files or functions. Centralize aesthetic identity into one compact data table/matrix (`VISUAL_GENOME`) inherited by terrain, actors, shaders, VFX, and UI:
+Centralize aesthetic identity into one compact data table/matrix (`VISUAL_GENOME`) inherited by terrain, actors, shaders, VFX, and UI:
 
 - **Luminance Bands (0.0 - 1.0)**:
   - `farSkyBg`: `0.08 - 0.25` (or `0.65 - 0.85` for bright daylight worlds), low local contrast.
@@ -27,41 +27,28 @@ Never scatter hardcoded hex colors, random particle sizes, or conflicting alpha 
 
 ## 3. Combat & Skill VFX Grammar (Readability + Awe)
 
-Great modern VFX feel massive and intricate without ever obscuring gameplay:
-
 1. **The 4-Beat Lifecycle**:
    - **Beat 1 - Anticipation (15-25% duration)**: Energy draws inward; ground telegraph shows sharp outer boundary with clean translucent fill; silhouette contracts/coils.
-   - **Beat 2 - Peak Impact (10-15% duration)**: 1-2 frame crisp contrast spike (optional brief inverted/desaturated flash on ultimate finishers), 30-70ms hitstop, expanding geometric shockwave, velocity injection into fluid/debris/foliage buffers.
-   - **Beat 3 - Active Energy (30-40% duration)**: Dense, structured core surrounded by delicate high-frequency micro-sparks/arcs (never uniform blurry circles).
-   - **Beat 4 - Physical Aftermath (30-40%)**: Lingering backlit smoke curling via fluid vorticity, cooling embers drifting upward, persistent scorch marks or fractured ground decals fading over 5-15 seconds.
+   - **Beat 2 - Peak Impact (10-15% duration)**: 1-2 frame crisp contrast spike, 30-70ms hitstop, expanding geometric shockwave, velocity injection into fluid/debris/foliage buffers.
+   - **Beat 3 - Active Energy (30-40% duration)**: Dense, structured core surrounded by delicate high-frequency micro-sparks/arcs.
+   - **Beat 4 - Physical Aftermath (30-40% duration)**: Lingering backlit smoke curling via fluid vorticity, cooling embers drifting upward, persistent scorch marks or fractured ground decals fading over 5-15 seconds.
 2. **Silhouette-First Skill Differentiation**:
-   - Distinguish skills by **shape language and physics**, not just color swaps:
-     - *Kinetic / Slash*: Razor-sharp curved crescent ribbon + directional spark spray + clean air distortion.
-     - *Tectonic / Heavy*: Radial fractured ground shards + rising dust curtain + heavy downward camera thump.
-     - *Arcane / Fluid*: Swirling vorticity vortex + orbiting micro-glyph rings + refractive halo.
-     - *Lightning / Precision*: Recursive midpoint-displaced jagged core + brief sharp shadow cast across terrain.
+   - Distinguish skills by **shape language and physics**, not just color swaps (razor-sharp curved crescent ribbons, radial fractured stone shards, swirling vorticity vortexes, recursive jagged lightning arcs).
 3. **Effect Priority & Collision Prevention**:
-   - Assign every VFX a visual tier (`Ambient = 0`, `Basic = 1`, `Major Skill = 2`, `Ultimate / Boss Phase = 3`).
-   - When a Tier-3 event fires, automatically attenuate Tier-0/1 brightness and density for 0.5-1.5s so the focal spectacle commands the screen cleanly instead of clashing with background noise.
+   - Assign every VFX a visual tier (`Ambient = 0`, `Basic = 1`, `Major Skill = 2`, `Ultimate / Boss Phase = 3`). When a Tier-3 event fires, automatically attenuate Tier-0/1 brightness and density for 0.5-1.5s so the focal spectacle commands the screen cleanly.
 
 ## 4. Anti-Slop Checklist (Eliminating Childish Aesthetics and Visual Debt)
 
-Audit and eliminate every item on this list:
-
 - **Ban Raw Emojis and System Fonts in Game Art**: Replace emoji icons and default browser text buttons with clean, mathematically drawn vector paths or pixel-crafted icons inheriting the Master Visual Genome.
-- **Ban Uncalibrated Rainbow Soup**: Never let every enemy, skill, and loot drop scream in unrelated 100%-saturation hues. Anchor the world in an analogous or split-complementary palette with deliberate temperature tension.
+- **Ban Uncalibrated Rainbow Soup**: Anchor the world in an analogous or split-complementary palette with deliberate temperature tension.
 - **Ban Floating Unlit Shapes**: Every character, prop, tree, and rock requires grounded contact AO, directional lighting aligned to the global Key Light, and subtle environmental reflection/rim light.
-- **Ban Static Dead Arenas**: Even when idle, the world should breathe softly (slow cloud shadows drifting across terrain, subtle wind ripples in grass/water, ambient dust motes catching light beams, gentle breathing animations on idle stances).
-- **Ban Cluttered Desktop/Mobile HUD Overlays**:
-  - Desktop: Clean, minimal, structured panels with subtle translucent glass/etched framing aligned strictly to screen edges so the center 75%+ remains pure unobstructed art.
-  - Small / Mobile Screens: Collapse panels automatically into compact, translucent, centered minimal icon toggles so the live game canvas stays crisp and unobstructed.
+- **Ban Static Dead Arenas**: Even when idle, the world breathes softly (drifting cloud shadows, wind ripples in grass/water, ambient dust motes catching light beams).
+- **Ban Cluttered Desktop/Mobile HUD Overlays**: Clean edge-aligned panels on desktop (center 75%+ unobstructed art); compact, translucent, centered minimal icon toggles on mobile viewports.
 
 ## 5. Self-Audit Visual Quality Gates
 
-Run these five checks mentally (or via frame inspection) after every rendering iteration:
-
-1. **Grayscale Readability Check**: Convert the scene to luminance only. Can you identify the player, active threats, incoming hitboxes, and walls in under 200 ms?
-2. **Scale Contrast Check**: Does the frame juxtapose at least three scales (massive architecture/sky backdrop, mid-scale characters/props, fine micro-sparks/surface grain/foliage blades)?
-3. **Negative Space Ratio**: Does at least 30-40% of the frame act as calm visual breathing room (sky, mist, clean floor planes, deep shadow) so high-detail focal zones feel deliberate and luxurious?
-4. **Physics Continuity Check**: Do explosions kick up floor-matched dust/debris? Do glowing spells illuminate nearby ground and walls? Do fast dashes leave fluid/wind wakes?
-5. **Cohesion & Frame Budget Check**: Does every rendered pass share one unified coordinate/lighting/palette architecture with zero duplicate shader math, maintaining smooth 60+ FPS on target hardware?
+1. **Grayscale Readability Check**: Convert the scene to luminance only. Player, active threats, incoming hitboxes, and walls must read in under 200 ms.
+2. **Scale Contrast Check**: Juxtapose at least three scales (massive architecture/sky backdrop, mid-scale characters/props, fine micro-sparks/surface grain/foliage blades).
+3. **Negative Space Ratio**: At least 30-40% of the frame acts as calm visual breathing room so focal zones feel luxurious.
+4. **Physics Continuity Check**: Explosions kick up floor-matched dust/debris; glowing spells cast ReSTIR/SH bounce light onto nearby terrain; dashes leave fluid/wind wakes.
+5. **Cohesion & Frame Budget Check**: Zero duplicate shader passes; locked 60-240 FPS on GPU and 60+ FPS on pure CPU SIMD fallback.
